@@ -192,3 +192,8 @@ By completing this project, you will learn how to:
 
 ---
 
+👨‍💻 Author
+Ranjeet Kumar
+
+DevOps Engineer | Microsoft Azure | Terraform | Azure DevOps | Docker | Kubernetes | CI/CD
+
